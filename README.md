@@ -25,7 +25,7 @@ The code expects a third party font that resembles the arcade game. To provide t
 
 > Special shout out to [Digital Graphics Labs](https://www.fontspace.com/digital-graphics-labs) for sharing the amazing [Bitwise Font](https://www.fontspace.com/bitwise-font-f5077). Also checkout other fonts available in [fontspace.com](https://www.fontspace.com).
 
-Check the [Blog Post]()  that this repo is connected to.
+Check the [Blog Post](https://blog.asankasovis.com/12-1-pong-the-simplest-game-to-implement)  that this repo is connected to.
 
 ---
 
